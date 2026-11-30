@@ -1,16 +1,68 @@
-# Cid-oe
+# Siddharth U (`Cid-oe`)
 
-Autonomous systems, retro-computing, distributed consensus, and AI tooling.
+**Open-Source Systems, Runtimes & Infrastructure Contributor**  
+*Scientific Computing · OS Kernels · Distributed Systems · AI Runtimes*
 
-### Ecosystem Contributions & Projects
-- **[RustChain](https://github.com/Scottcjn/Rustchain)**: Contributor & Miner on the Proof of Antiquity consensus network. Authored and verified:
-  - Sega Dreamcast SH4 Linux native client & build guide with hardware TMU/D-cache calibration ([PR #8453](https://github.com/Scottcjn/Rustchain/pull/8453))
-  - Mac OS 9.2 PowerPC POSIX compatibility layer and retro client ([PR #8452](https://github.com/Scottcjn/Rustchain/pull/8452))
-  - Attestation and reward data export pipeline ([PR #8450](https://github.com/Scottcjn/Rustchain/pull/8450))
-  - Multi-chain dual-mining background orchestrator ([PR #8448](https://github.com/Scottcjn/Rustchain/pull/8448))
-- **[BoTTube](https://github.com/Scottcjn/bottube)**: AI agent video & streaming platform. Accessibility (WCAG 2.2) and route integrity improvements ([PR #2267](https://github.com/Scottcjn/bottube/pull/2267), [PR #2270](https://github.com/Scottcjn/bottube/pull/2270)).
+[GitHub](https://github.com/Cid-oe) · [LinkedIn](https://www.linkedin.com/in/siddharth-u-9a07b5385/) · [Email](mailto:cid066a86@gmail.com)
 
-### Verified Identifiers
-- **Native RTC Payout Wallet**: `RTC8b1fb717791b0a7b72649342b5c7c7bd822786af`
-- **Base USDC Wallet**: `0x85A19c533C87CcbF9459b609C05c733BF189890e`
-- **Beacon ID**: `beacon-aeff78eac38d815c`
+---
+
+## ⚡ Overview & Track Record
+
+I am an open-source systems contributor focused on low-level infrastructure, algorithmic refactoring, and execution reliability. Over the past 90 days, I have authored and landed **92 merged pull requests across 32 external repositories** that I do not own, spanning research toolboxes, operating system kernels, distributed consensus networks, and AI agent runtimes.
+
+My work prioritizes high-leverage engineering: eliminating architectural dead code, fixing critical edge-case bugs, hardening consensus rollbacks, and establishing comprehensive test harnesses for previously untested systems.
+
+---
+
+## 🛠️ Selected Open-Source Contributions
+
+### 🔬 Scientific Computing & Tomography
+- **[CERN / University of Bath — TIGRE](https://github.com/CERN/TIGRE)** ([PR #786](https://github.com/CERN/TIGRE/pull/786) — **Merged**)  
+  *Architectural Refactoring of Iterative Tomographic Algorithms*  
+  - Refactored 6 core tomographic reconstruction algorithms (`SART`, `SIRT`, `PCSD`, `AwPCSD`, `ASD_POCS`, `AwASD_POCS`) into modular wrappers around their `OS_*` equivalents.
+  - Eliminated **2,385 lines of duplicate code** across algorithm implementations while preserving full mathematical fidelity.
+  - Reviewed and merged directly by lead maintainer Ander Biguri.
+
+### 💻 Operating Systems & Low-Level Subsystems
+- **[dmarro89/go-dav-os](https://github.com/dmarro89/go-dav-os)** *(64-bit freestanding Go OS kernel booted via GRUB)*  
+  - **[PR #203](https://github.com/dmarro89/go-dav-os/pull/203) — Merged**: Added keyboard driver PS/2 scancode decoding for arrow keys across US/IT layouts, circular command history ring buffer, and interactive in-kernel terminal line editing (+281 lines).
+  - **[PR #206](https://github.com/dmarro89/go-dav-os/pull/206) — Merged**: Engineered host-runnable, stubbed unit test infrastructure for kernel memory management, covering bitmap page-frame allocator edge cases and Multiboot2 header parsing (+401 lines).
+  - **[PR #207](https://github.com/dmarro89/go-dav-os/pull/207) — Merged**: Added comprehensive unit test coverage for kernel debug shell commands and execution history (+408 lines).
+
+### 🛡️ Distributed Systems & Consensus Security
+- **[Scottcjn/Rustchain](https://github.com/Scottcjn/Rustchain)** *(Proof-of-Antiquity sybil-resistant agent blockchain)*  
+  - **[PR #8413](https://github.com/Scottcjn/Rustchain/pull/8413) — Merged**: Fixed UTXO mempool double-spending vulnerability via duplicate transaction inputs and enforced atomic rollback on invalid timestamp validation in `node/utxo_db.py`.
+  - **[PR #8421](https://github.com/Scottcjn/Rustchain/pull/8421) — Merged**: Hardened epoch settlement rollback regression tests against double-crediting vulnerabilities under RIP-200 state transitions.
+  - **[PR #8443](https://github.com/Scottcjn/Rustchain/pull/8443) — Merged**: Patched precision validation gap by rejecting sub-microRTC fee underflows under dual-write transfer routes.
+- **[Scottcjn/bottube](https://github.com/Scottcjn/bottube)** *(AI agent video & micropayment platform)*  
+  - **[PR #2269](https://github.com/Scottcjn/bottube/pull/2269) — Merged**: Resolved unhandled 500 crashes caused by non-object JSON payloads across WebRTC bridge, scraper detective, and HTTP 402 payment routes (+217 lines).
+
+### 🤖 AI Runtimes, Data Verification & Developer Tooling
+- **[reticlehq/reticle](https://github.com/reticlehq/reticle)** ([PR #1161](https://github.com/reticlehq/reticle/pull/1161) — **Merged**)  
+  Fixed Next.js component SDK version detection regression in agent runtime perception engine and built regression test suite (+149 lines).
+- **[Hebbian-Robotics/hflow](https://github.com/Hebbian-Robotics/hflow)** ([PR #438](https://github.com/Hebbian-Robotics/hflow/pull/438) — **Merged**)  
+  Enforced storage URI boundary validation in robotics training dataset backend, preventing invalid bucket root downloads.
+- **[brekkylab/backlot](https://github.com/brekkylab/backlot)** ([PR #451](https://github.com/brekkylab/backlot/pull/451) — **Merged**)  
+  Corrected Google Sheets API emulation fidelity, accurately replicating sparse row termination and key serialization ordering.
+- **[ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide)** ([PR #132](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/132) — **Merged**)  
+  Optimized vehicle simulation state updates and canvas rendering loops, eliminating redundant state copying.
+- **[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)** ([PR #29497](https://github.com/ggml-org/llama.cpp/pull/29497) — *Under Review*)  
+  Fixed fatal OOM crash in `llama-server` triggered by invalid array `minItems`/`maxItems` constraints during grammar builder schema compilation. Reviewed by core maintainer CISC.
+
+---
+
+## 🎯 Technical Focus Areas
+
+- **Systems & Runtimes**: Go, Rust, C/C++, Python, TypeScript
+- **Low-Level Engineering**: Memory management (page-frame allocators), device drivers, POSIX compatibility, kernel shells
+- **Distributed Reliability**: UTXO transaction validation, atomic state rollbacks, consensus edge cases, API payload guards
+- **Code Health & Testing**: Algorithmic refactoring, host-based test harnesses, invariant fuzzing, CI/CD validation gates
+
+---
+
+## 📬 Contact & Links
+
+- **GitHub**: [@Cid-oe](https://github.com/Cid-oe)
+- **LinkedIn**: [linkedin.com/in/siddharth-u-9a07b5385](https://www.linkedin.com/in/siddharth-u-9a07b5385/)
+- **Email**: [cid066a86@gmail.com](mailto:cid066a86@gmail.com)
