@@ -13,6 +13,8 @@ I am an open-source systems contributor focused on low-level infrastructure, alg
 
 My work prioritizes high-leverage engineering: eliminating architectural dead code, fixing critical edge-case bugs, hardening consensus rollbacks, and establishing comprehensive test harnesses for previously untested systems.
 
+📊 **Complete Audit**: Browse the [**Verified 92-PR Contribution Ledger (CONTRIBUTIONS.md)**](./CONTRIBUTIONS.md) for full diff metrics, commit SHAs, and maintainer reviews across all 32 external repositories.
+
 ---
 
 ## 🛠️ Selected Open-Source Contributions
