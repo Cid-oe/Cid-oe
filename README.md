@@ -9,13 +9,13 @@
 
 ## ⚡ Overview & Track Record
 
-I am an open-source systems contributor focused on low-level infrastructure, algorithmic refactoring, and execution reliability. Over the past 90 days, I have authored and landed **92 merged pull requests across 32 external repositories** that I do not own, spanning research toolboxes, operating system kernels, distributed consensus networks, and AI agent runtimes.
+I am an open-source systems contributor focused on low-level infrastructure, algorithmic refactoring, and execution reliability. Since August 2026, I have authored and landed **108 merged pull requests across 40 external repositories** that I do not own, spanning research toolboxes, operating system kernels, distributed consensus networks, and AI agent runtimes.
 
 My work prioritizes high-leverage engineering: eliminating architectural dead code, fixing critical edge-case bugs, hardening consensus rollbacks, and establishing comprehensive test harnesses for previously untested systems.
 
 📊 **Evaluator Briefing & Ledger**:
 - 📑 [**Anthropic Reviewer Briefing (ANTHROPIC_BRIEFING.md)**](./ANTHROPIC_BRIEFING.md) — Architectural teardowns of CERN/TIGRE, Rustchain, and go-dav-os with diff citations and program alignment.
-- 📋 [**Verified 92-PR Contribution Ledger (CONTRIBUTIONS.md)**](./CONTRIBUTIONS.md) — Complete indexed table of all 92 merged external pull requests.
+- 📋 [**Verified 108-PR Contribution Ledger (CONTRIBUTIONS.md)**](./CONTRIBUTIONS.md) — Complete indexed table of all 108 merged external pull requests.
 - 🌐 [**Interactive Web Dossier (dossier.html)**](./dossier.html) — Interactive client-side searchable and filterable review dashboard.
 
 ---
@@ -28,6 +28,8 @@ My work prioritizes high-leverage engineering: eliminating architectural dead co
   - Refactored 6 core tomographic reconstruction algorithms (`SART`, `SIRT`, `PCSD`, `AwPCSD`, `ASD_POCS`, `AwASD_POCS`) into modular wrappers around their `OS_*` equivalents.
   - Eliminated **2,385 lines of duplicate code** across algorithm implementations while preserving full mathematical fidelity.
   - Reviewed and merged directly by lead maintainer Ander Biguri.
+- **[CERN Open Data Portal](https://github.com/cernopendata/cernopendata-portal)** ([PR #414](https://github.com/cernopendata/cernopendata-portal/pull/414) — **Merged**) & **[InvenioRDM](https://github.com/inveniosoftware/invenio-app-rdm)** ([PR #3583](https://github.com/inveniosoftware/invenio-app-rdm/pull/3583) — **Merged**)  
+  Fixed LaTeX-to-Unicode record title rendering in CERN Open Data Portal and prevented long filename layout breakage on InvenioRDM landing pages.
 
 ### 💻 Operating Systems & Low-Level Subsystems
 - **[dmarro89/go-dav-os](https://github.com/dmarro89/go-dav-os)** *(64-bit freestanding Go OS kernel booted via GRUB)*  
@@ -52,8 +54,10 @@ My work prioritizes high-leverage engineering: eliminating architectural dead co
   Corrected Google Sheets API emulation fidelity, accurately replicating sparse row termination and key serialization ordering.
 - **[ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide)** ([PR #132](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/pull/132) — **Merged**)  
   Optimized vehicle simulation state updates and canvas rendering loops, eliminating redundant state copying.
-- **[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)** ([PR #29497](https://github.com/ggml-org/llama.cpp/pull/29497) — *Under Review*)  
+- **[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)** ([PR #29497](https://github.com/ggml-org/llama.cpp/pull/29497) — **Merged**)  
   Fixed fatal OOM crash in `llama-server` triggered by invalid array `minItems`/`maxItems` constraints during grammar builder schema compilation. Reviewed by core maintainer CISC.
+- **[KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything)** ([PR #695](https://github.com/KnowifyLab/Understand-Anything/pull/695) — **Merged**)  
+  Fixed git flag injection vulnerability in repository staleness check.
 
 ---
 
